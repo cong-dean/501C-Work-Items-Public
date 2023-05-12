@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Eg a project or process</description>
+    <externalId>false</externalId>
+    <label>Parent</label>
+    <referenceTo>SystemDocumentation__c</referenceTo>
+    <relationshipLabel>System Documentation (Parent)</relationshipLabel>
+    <relationshipName>SystemDocumentation</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

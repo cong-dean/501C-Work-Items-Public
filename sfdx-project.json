@@ -1,0 +1,23 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true,
+      "package": "Documentation",
+      "versionName": "Version 1.1",
+      "versionNumber": "1.0.1.NEXT"
+    }
+  ],
+  "name": "Documentation",
+  "namespace": "C501",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "56.0",
+  "packageAliases": {
+    "Documentation": "0Ho6Q000000GmaYSAS",
+    "Documentation@1.0.0-1": "04t6Q000000UAVRQA4",
+    "Documentation@1.0.0-2": "04t6Q000000UAVWQA4",
+    "Documentation@1.0.0-3": "04t6Q000000UAWUQA4",
+    "Documentation@1.0.0-4": "04t6Q000000UAWZQA4",
+    "Documentation@1.0.1-1": "04t6Q000000UAWeQAO"
+  }
+}
