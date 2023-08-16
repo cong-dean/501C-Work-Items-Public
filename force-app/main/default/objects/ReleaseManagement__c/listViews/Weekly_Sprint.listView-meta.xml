@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Weekly_Sprint</fullName>
+    <columns>NAME</columns>
+    <columns>Subject__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Sprint__c</field>
+        <operation>equals</operation>
+        <value>Weekly Sprint</value>
+    </filters>
+    <label>Weekly Sprint</label>
+</ListView>
