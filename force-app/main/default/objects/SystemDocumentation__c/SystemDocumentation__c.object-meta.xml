@@ -168,7 +168,6 @@
     <pluralLabel>System Documentation</pluralLabel>
     <searchLayouts>
         <searchResultsAdditionalFields>Parent__c</searchResultsAdditionalFields>
-        <searchResultsAdditionalFields xsi:nil="true"></searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Type__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Object__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Status__c</searchResultsAdditionalFields>
