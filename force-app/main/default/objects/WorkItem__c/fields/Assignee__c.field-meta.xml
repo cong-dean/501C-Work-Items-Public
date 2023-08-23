@@ -5,7 +5,7 @@
     <externalId>false</externalId>
     <label>Assignee</label>
     <referenceTo>User</referenceTo>
-    <relationshipName>ReleaseManagement</relationshipName>
+    <relationshipName>WorkItemAssignee</relationshipName>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
     <trackHistory>true</trackHistory>

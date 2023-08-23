@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>RM_Default</fullName>
+    <fullName>Workitem_Default</fullName>
     <fields>Subject__c</fields>
     <fields>Epic__c</fields>
     <fields>Main_Task__c</fields>
@@ -8,5 +8,5 @@
     <fields>EndDate__c</fields>
     <fields>Assignee__c</fields>
     <fields>Name</fields>
-    <label>RM-Default</label>
+    <label>Workitem-Default</label>
 </CompactLayout>

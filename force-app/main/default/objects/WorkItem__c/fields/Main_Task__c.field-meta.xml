@@ -12,15 +12,15 @@
             <value>Subtask</value>
         </filterItems>
         <filterItems>
-            <field>ReleaseManagement__c.Type__c</field>
+            <field>WorkItem__c.Type__c</field>
             <operation>equals</operation>
             <value>Task</value>
         </filterItems>
         <isOptional>false</isOptional>
     </lookupFilter>
-    <referenceTo>ReleaseManagement__c</referenceTo>
-    <relationshipLabel>Subtasks</relationshipLabel>
-    <relationshipName>Release_Management1</relationshipName>
+    <referenceTo>WorkItem__c</referenceTo>
+    <relationshipLabel>Work Items (Main Task)</relationshipLabel>
+    <relationshipName>WorkItemsMainTask</relationshipName>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
     <trackHistory>false</trackHistory>

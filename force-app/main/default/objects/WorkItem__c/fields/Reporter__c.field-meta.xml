@@ -5,7 +5,7 @@
     <externalId>false</externalId>
     <label>Reporter</label>
     <referenceTo>User</referenceTo>
-    <relationshipName>Release_Management</relationshipName>
+    <relationshipName>WorkItemReporter</relationshipName>
     <required>false</required>
     <trackFeedHistory>true</trackFeedHistory>
     <trackHistory>false</trackHistory>

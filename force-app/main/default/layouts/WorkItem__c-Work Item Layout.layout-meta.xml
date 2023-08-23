@@ -57,7 +57,7 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>RelatedUserStory__c</field>
+                <field>RelatedWorkItem__c</field>
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
@@ -146,7 +146,7 @@
             <sortOrder>5</sortOrder>
         </platformActionListItems>
         <platformActionListItems>
-            <actionName>ReleaseManagement__c.RM_Log_A_Call</actionName>
+            <actionName>WorkItem__c.RM_Log_A_Call</actionName>
             <actionType>QuickAction</actionType>
             <sortOrder>6</sortOrder>
         </platformActionListItems>
@@ -156,12 +156,12 @@
             <sortOrder>7</sortOrder>
         </platformActionListItems>
         <platformActionListItems>
-            <actionName>ReleaseManagement__c.New_Event</actionName>
+            <actionName>WorkItem__c.New_Event</actionName>
             <actionType>QuickAction</actionType>
             <sortOrder>8</sortOrder>
         </platformActionListItems>
         <platformActionListItems>
-            <actionName>ReleaseManagement__c.RM_New_Task</actionName>
+            <actionName>WorkItem__c.RM_New_Task</actionName>
             <actionType>QuickAction</actionType>
             <sortOrder>9</sortOrder>
         </platformActionListItems>
@@ -204,14 +204,14 @@
         <fields>EndDate__c</fields>
         <fields>Status__c</fields>
         <fields>Assignee__c</fields>
-        <relatedList>ReleaseManagement__c.RelatedUserStory__c</relatedList>
+        <relatedList>WorkItem__c.RelatedWorkItem__c</relatedList>
     </relatedLists>
     <relatedLists>
         <fields>NAME</fields>
         <fields>Subject__c</fields>
         <fields>Assignee__c</fields>
         <fields>EndDate__c</fields>
-        <relatedList>ReleaseManagement__c.Epic__c</relatedList>
+        <relatedList>WorkItem__c.Epic__c</relatedList>
         <sortField>NAME</sortField>
         <sortOrder>Asc</sortOrder>
     </relatedLists>
@@ -220,7 +220,7 @@
         <fields>Subject__c</fields>
         <fields>Assignee__c</fields>
         <fields>EndDate__c</fields>
-        <relatedList>ReleaseManagement__c.Main_Task__c</relatedList>
+        <relatedList>WorkItem__c.Main_Task__c</relatedList>
     </relatedLists>
     <showEmailCheckbox>false</showEmailCheckbox>
     <showHighlightsPanel>false</showHighlightsPanel>
@@ -228,7 +228,7 @@
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
     <showSubmitAndAttachButton>false</showSubmitAndAttachButton>
     <summaryLayout>
-        <masterLabel>00h6t000001d120</masterLabel>
+        <masterLabel>00hDa0000065S6n</masterLabel>
         <sizeX>4</sizeX>
         <sizeY>0</sizeY>
         <summaryLayoutStyle>Default</summaryLayoutStyle>

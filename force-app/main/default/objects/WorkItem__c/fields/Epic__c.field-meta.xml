@@ -7,7 +7,7 @@
     <lookupFilter>
         <active>true</active>
         <filterItems>
-            <field>ReleaseManagement__c.Type__c</field>
+            <field>WorkItem__c.Type__c</field>
             <operation>equals</operation>
             <value>Epic</value>
         </filterItems>
@@ -18,8 +18,7 @@
         </filterItems>
         <isOptional>false</isOptional>
     </lookupFilter>
-    <referenceTo>ReleaseManagement__c</referenceTo>
-    <relationshipLabel>Epic Tasks</relationshipLabel>
+    <referenceTo>WorkItem__c</referenceTo>
     <relationshipName>EpicMembers</relationshipName>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>
