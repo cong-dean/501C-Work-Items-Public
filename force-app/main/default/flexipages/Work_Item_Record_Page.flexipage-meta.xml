@@ -220,15 +220,25 @@
                     <name>uiBehavior</name>
                     <value>required</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.EndDate__c</fieldItem>
-                <identifier>RecordEndDate__cField</identifier>
+                <fieldItem>Record.Due_Date__c</fieldItem>
+                <identifier>RecordC501_Due_Date_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
             <fieldInstance>
                 <fieldInstanceProperties>
                     <name>uiBehavior</name>
-                    <value>required</value>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Completed_Date__c</fieldItem>
+                <identifier>RecordC501_Completed_Date_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
                 </fieldInstanceProperties>
                 <fieldItem>Record.Assignee__c</fieldItem>
                 <identifier>RecordAssignee__cField</identifier>
@@ -244,7 +254,7 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.RelatedUserStory__c</fieldItem>
+                <fieldItem>Record.RelatedWorkItem__c</fieldItem>
                 <identifier>RecordRelatedUserStory__cField</identifier>
             </fieldInstance>
         </itemInstances>
@@ -256,6 +266,16 @@
                 </fieldInstanceProperties>
                 <fieldItem>Record.Status__c</fieldItem>
                 <identifier>RecordStatus__cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Closed_Reason__c</fieldItem>
+                <identifier>RecordC501_Closed_Reason_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -286,6 +306,26 @@
                 </fieldInstanceProperties>
                 <fieldItem>Record.Sprint__c</fieldItem>
                 <identifier>RecordSprint__cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Blocked__c</fieldItem>
+                <identifier>RecordC501_Blocked_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Blocked_Reason__c</fieldItem>
+                <identifier>RecordC501_Blocked_Reason_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-23ae876f-70ad-449a-af9a-f1509774837c</name>
