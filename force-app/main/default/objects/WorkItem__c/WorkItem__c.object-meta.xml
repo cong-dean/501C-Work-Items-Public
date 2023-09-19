@@ -163,6 +163,7 @@
     </nameField>
     <pluralLabel>Work Items</pluralLabel>
     <searchLayouts>
+        <listViewButtons>Move_To_New_Sprint</listViewButtons>
         <searchResultsAdditionalFields>Subject__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Type__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>StartDate__c</searchResultsAdditionalFields>

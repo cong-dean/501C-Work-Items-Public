@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Epic_Creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND (NOT($Permission.Work_Item_Epic), ISPICKVAL( Type__c , &quot;Epic&quot;)  )</errorConditionFormula>
+    <errorDisplayField>Type__c</errorDisplayField>
+    <errorMessage>User is not allowed to create Epic work item.</errorMessage>
+</ValidationRule>

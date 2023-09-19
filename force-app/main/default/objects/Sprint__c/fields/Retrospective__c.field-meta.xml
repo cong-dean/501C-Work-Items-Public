@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retrospective__c</fullName>
+    <defaultValue>&quot;What went well?&quot;  &amp; BR()  &amp;  &quot;What can we improve?&quot;  &amp; BR()  &amp; &quot;Action items?&quot;</defaultValue>
+    <externalId>false</externalId>
+    <label>Retrospective</label>
+    <length>32768</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>20</visibleLines>
+</CustomField>

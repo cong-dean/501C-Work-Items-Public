@@ -125,6 +125,16 @@
                 <identifier>RecordDescription__cField</identifier>
             </fieldInstance>
         </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Retrospective__c</fieldItem>
+                <identifier>RecordC501_Retrospective_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
         <name>Facet-738dd1c4-17a7-4e65-a6b8-8822a1778c58</name>
         <type>Facet</type>
     </flexiPageRegions>
@@ -150,6 +160,10 @@
                     <value>Facet-75139855-349b-47c4-a99b-d008f8e1a279</value>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
+                    <name>horizontalAlignment</name>
+                    <value>false</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
                     <name>label</name>
                     <value>Information</value>
                 </componentInstanceProperties>
@@ -162,6 +176,10 @@
                 <componentInstanceProperties>
                     <name>columns</name>
                     <value>Facet-60a80484-7d2b-491f-8bb0-b0e608e30c5d</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>horizontalAlignment</name>
+                    <value>false</value>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>label</name>
@@ -242,6 +260,10 @@
                 <componentInstanceProperties>
                     <name>columns</name>
                     <value>Facet-855f7d2b-97a7-4033-891b-2ee0747bdbe8</value>
+                </componentInstanceProperties>
+                <componentInstanceProperties>
+                    <name>horizontalAlignment</name>
+                    <value>false</value>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>label</name>
