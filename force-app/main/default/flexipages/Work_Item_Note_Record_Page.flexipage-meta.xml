@@ -21,6 +21,16 @@
                 <identifier>RecordC501_Work_Item_cField</identifier>
             </fieldInstance>
         </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Subject__c</fieldItem>
+                <identifier>RecordC501_Subject_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
         <name>Facet-a8ba9c7f-e32d-445c-8113-8b9cb1bd0422</name>
         <type>Facet</type>
     </flexiPageRegions>

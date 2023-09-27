@@ -7,6 +7,7 @@
 .sfdx/
 .localdevserver/
 force-app/main/default/appMenus
+force-app/main/default/profiles
 deploy-options.json
 
 # LWC VSCode autocomplete

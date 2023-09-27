@@ -5,6 +5,7 @@
 package.xml
 force-app/main/default/appMenus
 force-app/main/default/profiles
+*/profiles/
 
 # LWC configuration files
 **/jsconfig.json
