@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>When_Type_is_Task_Epic_is_required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND (ISBLANK( Epic__c ), ISPICKVAL( Type__c , &quot;Task&quot;) )</errorConditionFormula>
+    <errorDisplayField>Epic__c</errorDisplayField>
+    <errorMessage>Epic is required when Type is &quot;Task&quot;</errorMessage>
+</ValidationRule>
