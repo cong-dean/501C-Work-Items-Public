@@ -3,16 +3,26 @@
     <fullName>Active</fullName>
     <columns>NAME</columns>
     <columns>Subject__c</columns>
-    <columns>EndDate__c</columns>
-    <columns>Sprint__c</columns>
     <columns>Assignee__c</columns>
+    <columns>Due_Date__c</columns>
+    <columns>Sprint__c</columns>
     <columns>Status__c</columns>
     <columns>StartDate__c</columns>
     <filterScope>Everything</filterScope>
     <filters>
         <field>Status__c</field>
         <operation>notEqual</operation>
-        <value>Done</value>
+        <value>Closed</value>
+    </filters>
+    <filters>
+        <field>Type__c</field>
+        <operation>notEqual</operation>
+        <value>Epic</value>
+    </filters>
+    <filters>
+        <field>Blocked__c</field>
+        <operation>equals</operation>
+        <value>0</value>
     </filters>
     <label>Active</label>
 </ListView>

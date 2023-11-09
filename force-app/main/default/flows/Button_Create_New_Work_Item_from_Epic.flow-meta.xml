@@ -68,6 +68,9 @@
         <label>Create Work Item</label>
         <locationX>176</locationX>
         <locationY>350</locationY>
+        <faultConnector>
+            <targetReference>Create_Work_Item_Error_Screen</targetReference>
+        </faultConnector>
         <inputAssignments>
             <field>AdditionalInformation__c</field>
             <value>
@@ -221,7 +224,7 @@
                     <dataType>String</dataType>
                     <fieldText>Subject</fieldText>
                     <fieldType>InputField</fieldType>
-                    <isRequired>true</isRequired>
+                    <isRequired>false</isRequired>
                 </fields>
                 <inputParameters>
                     <name>width</name>
@@ -285,7 +288,7 @@
                     <dataType>String</dataType>
                     <fieldText>Status</fieldText>
                     <fieldType>DropdownBox</fieldType>
-                    <isRequired>true</isRequired>
+                    <isRequired>false</isRequired>
                 </fields>
                 <fields>
                     <name>Priority</name>
@@ -429,7 +432,23 @@
             <regionContainerType>SectionWithHeader</regionContainerType>
         </fields>
         <showFooter>true</showFooter>
-        <showHeader>true</showHeader>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>Create_Work_Item_Error_Screen</name>
+        <label>Create Work Item Error Screen</label>
+        <locationX>440</locationX>
+        <locationY>458</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <fields>
+            <name>Create_Word_Item_Error_Text</name>
+            <fieldText>&lt;p&gt;Error Creating Work Item: {!$Flow.FaultMessage}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
     </screens>
     <start>
         <locationX>50</locationX>

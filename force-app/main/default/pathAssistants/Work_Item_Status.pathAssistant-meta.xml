@@ -4,5 +4,43 @@
     <entityName>WorkItem__c</entityName>
     <fieldName>Status__c</fieldName>
     <masterLabel>Work Item Status</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Status__c</fieldNames>
+        <fieldNames>Due_Date__c</fieldNames>
+        <fieldNames>Assignee__c</fieldNames>
+        <picklistValueName>Approved To do</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>EndDate__c</fieldNames>
+        <fieldNames>Closed_Reason__c</fieldNames>
+        <fieldNames>Status__c</fieldNames>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Assignee__c</fieldNames>
+        <fieldNames>Description__c</fieldNames>
+        <picklistValueName>In Progress</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Due_Date__c</fieldNames>
+        <fieldNames>Subject__c</fieldNames>
+        <fieldNames>Type__c</fieldNames>
+        <picklistValueName>Investigation</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Assignee__c</fieldNames>
+        <fieldNames>Due_Date__c</fieldNames>
+        <fieldNames>Epic__c</fieldNames>
+        <fieldNames>Priority__c</fieldNames>
+        <fieldNames>Type__c</fieldNames>
+        <picklistValueName>New</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>EndDate__c</fieldNames>
+        <fieldNames>Assignee__c</fieldNames>
+        <fieldNames>Description__c</fieldNames>
+        <fieldNames>AdditionalInformation__c</fieldNames>
+        <picklistValueName>Ready for Review</picklistValueName>
+    </pathAssistantSteps>
     <recordTypeName>__MASTER__</recordTypeName>
 </PathAssistant>

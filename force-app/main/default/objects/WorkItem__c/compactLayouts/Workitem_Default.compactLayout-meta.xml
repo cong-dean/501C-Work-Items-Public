@@ -3,9 +3,9 @@
     <fullName>Workitem_Default</fullName>
     <fields>Subject__c</fields>
     <fields>Epic__c</fields>
-    <fields>Main_Task__c</fields>
+    <fields>Epic_Subject__c</fields>
     <fields>Sprint__c</fields>
-    <fields>EndDate__c</fields>
+    <fields>Due_Date__c</fields>
     <fields>Assignee__c</fields>
     <fields>Name</fields>
     <label>Workitem-Default</label>

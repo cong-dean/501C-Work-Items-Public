@@ -47,7 +47,7 @@
     </actionOverrides>
     <actionOverrides>
         <actionName>Tab</actionName>
-        <content>WorkItemAppHome</content>
+        <content>WorkItemApp_HomeDashboard</content>
         <formFactor>Large</formFactor>
         <skipRecordTypeSelect>false</skipRecordTypeSelect>
         <type>Flexipage</type>
@@ -55,6 +55,8 @@
     </actionOverrides>
     <brand>
         <headerColor>#FA0C0C</headerColor>
+        <logo>X501_Commons_High_Resolution_Logo</logo>
+        <logoVersion>1</logoVersion>
         <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
     </brand>
     <description>Collect your Work Items and plan them</description>
@@ -63,13 +65,13 @@
     <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
-    <label>501 Commons</label>
+    <label>501C Work Items</label>
     <navType>Standard</navType>
     <tabs>standard-home</tabs>
-    <tabs>Sprint__c</tabs>
-    <tabs>standard-report</tabs>
-    <tabs>Work_Item_Notes__c</tabs>
     <tabs>WorkItem__c</tabs>
+    <tabs>Sprint__c</tabs>
+    <tabs>standard-Feed</tabs>
+    <tabs>standard-report</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>Release_Management_UtilityBar</utilityBar>
 </CustomApplication>

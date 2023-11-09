@@ -4,6 +4,7 @@
     <columns>NAME</columns>
     <columns>Epic__c</columns>
     <columns>Subject__c</columns>
+    <columns>Type__c</columns>
     <columns>Priority__c</columns>
     <columns>EndDate__c</columns>
     <columns>Sprint__c</columns>

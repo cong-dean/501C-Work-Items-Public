@@ -48,12 +48,6 @@
                 <isActive>false</isActive>
                 <label>Blocked</label>
             </value>
-            <value>
-                <fullName>Done</fullName>
-                <default>false</default>
-                <isActive>false</isActive>
-                <label>Done</label>
-            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
