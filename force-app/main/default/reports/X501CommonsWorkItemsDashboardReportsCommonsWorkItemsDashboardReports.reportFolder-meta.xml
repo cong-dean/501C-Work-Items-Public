@@ -2,8 +2,8 @@
 <ReportFolder xmlns="http://soap.sforce.com/2006/04/metadata">
     <folderShares>
         <accessLevel>Manage</accessLevel>
-        <sharedTo>X501C_WorkItems</sharedTo>
-        <sharedToType>Group</sharedToType>
+        <sharedTo>allInternalUsers</sharedTo>
+        <sharedToType>Organization</sharedToType>
     </folderShares>
     <name>501 Commons Work Items Dashboard Reports</name>
 </ReportFolder>
