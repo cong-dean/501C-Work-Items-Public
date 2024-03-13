@@ -162,9 +162,11 @@
         <type>AutoNumber</type>
     </nameField>
     <pluralLabel>Work Items</pluralLabel>
-    <recordTypeTrackFeedHistory>false</recordTypeTrackFeedHistory>
-    <recordTypeTrackHistory>false</recordTypeTrackHistory>
     <searchLayouts>
+        <excludedStandardButtons>OpenListInQuip</excludedStandardButtons>
+        <excludedStandardButtons>NewFromDocument</excludedStandardButtons>
+        <excludedStandardButtons>Accept</excludedStandardButtons>
+        <excludedStandardButtons>Import</excludedStandardButtons>
         <listViewButtons>Move_To_New_Sprint</listViewButtons>
         <listViewButtons>New_Recurring_Task</listViewButtons>
         <searchResultsAdditionalFields>Subject__c</searchResultsAdditionalFields>
