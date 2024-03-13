@@ -162,8 +162,11 @@
         <type>AutoNumber</type>
     </nameField>
     <pluralLabel>Work Items</pluralLabel>
+    <recordTypeTrackFeedHistory>false</recordTypeTrackFeedHistory>
+    <recordTypeTrackHistory>false</recordTypeTrackHistory>
     <searchLayouts>
         <listViewButtons>Move_To_New_Sprint</listViewButtons>
+        <listViewButtons>New_Recurring_Task</listViewButtons>
         <searchResultsAdditionalFields>Subject__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>Type__c</searchResultsAdditionalFields>
         <searchResultsAdditionalFields>StartDate__c</searchResultsAdditionalFields>

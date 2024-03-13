@@ -66,6 +66,14 @@
         <connector>
             <targetReference>Get_501_Commons_Id</targetReference>
         </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Assignee__c</field>
+            <operator>IsNull</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
         <object>WorkItem__c</object>
         <recordTriggerType>Create</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>

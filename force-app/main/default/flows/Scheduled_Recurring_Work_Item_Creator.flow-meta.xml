@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>59.0</apiVersion>
+    <assignments>
+        <name>Add_to_Task_Collections</name>
+        <label>Add to Task Collections</label>
+        <locationX>264</locationX>
+        <locationY>792</locationY>
+        <assignmentItems>
+            <assignToReference>collNewTasks</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>varNewTask</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>collTasksToUpdate</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Loop_Existing_Recurring_Tasks</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_New_Task_Values</name>
+        <label>Assign New Task Values</label>
+        <locationX>264</locationX>
+        <locationY>576</locationY>
+        <assignmentItems>
+            <assignToReference>varNewTask.Most_Recent_Recurring__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Subject__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Subject__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Epic__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Epic__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Description__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Description__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.StartDate__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>forNextStartDate</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Due_Date__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>forNextDueDate</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Type__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Recurring Task</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Type__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Task</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Priority__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Medium</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Assignee__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Assignee__c</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Set_Old_Item_Most_Recent_Status</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Set_Old_Item_Most_Recent_Status</name>
+        <label>Set Old Item Most Recent Status</label>
+        <locationX>264</locationX>
+        <locationY>684</locationY>
+        <assignmentItems>
+            <assignToReference>Loop_Existing_Recurring_Tasks.Most_Recent_Recurring__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <booleanValue>false</booleanValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Add_to_Task_Collections</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Is_it_Time_for_New_Item</name>
+        <label>Is it Time for New Item?</label>
+        <locationX>396</locationX>
+        <locationY>468</locationY>
+        <defaultConnector>
+            <targetReference>Loop_Existing_Recurring_Tasks</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Not Time for New Item</defaultConnectorLabel>
+        <rules>
+            <name>Time_for_New_Item</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>forNextStartDate</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <elementReference>$Flow.CurrentDate</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_New_Task_Values</targetReference>
+            </connector>
+            <label>Time for New Item</label>
+        </rules>
+    </decisions>
+    <description>changed Recurring Task RT to Recurring Task Type
+added annual frequency
+removed Test Due Date</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>forNextDueDate</name>
+        <dataType>Date</dataType>
+        <expression>TODAY() +
+/* days between start date and due date on current item */
+( {!Loop_Existing_Recurring_Tasks.Due_Date__c} - {!Loop_Existing_Recurring_Tasks.StartDate__c} )</expression>
+    </formulas>
+    <formulas>
+        <name>forNextStartDate</name>
+        <dataType>Date</dataType>
+        <expression>DATE( 
+/* CURRENT YEAR */
+YEAR( {!Loop_Existing_Recurring_Tasks.StartDate__c} ) + 
+/* PLUS 1 IF ANNUAL */
+IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Annual&quot;), 1, 
+/* PLUS 1 IF MONTHLY OR QUARTERLY AND NEW MONTH IS SMALLER THAN LAST ITEM MONTH */
+IF( {!forNextStartDateMonth} &lt; MONTH( {!Loop_Existing_Recurring_Tasks.StartDate__c} ), 1, 
+/* PLUS 0 IF ANNUAL OR QUARTERLY AND NEW MONTH IS NOT LESS THAN LAST ITEM MONTH */
+0 )), 
+/* MONTH */
+{!forNextStartDateMonth},
+/* DAY */
+{!Loop_Existing_Recurring_Tasks.Day_of_Month_Start__c} )</expression>
+    </formulas>
+    <formulas>
+        <description>Returns month of the start date of the next recurring item based on the item’s frequency.
+If it’s annual, it should be the same as the original item. Otherwise, it’s the old item month plus 1 (if monthly) or 3 if (quarterly). The MOD formula accounts for the fact that the sum of the old month may exceed 12, meaning the month number is less than the original. For instance,
+Old item is quarterly recurring item starting in March, then the sum of the original month with 3 is 6. The remainder of the 6 divided by 12 is 6, the month in which the next item should start.
+Old item is a monthly recurring item starting in December, then the sum of 12 and 1 is 13, more than the months in a year. Dividing 13 by 12, the remainder is 1, the starting month of the next recurring item.</description>
+        <name>forNextStartDateMonth</name>
+        <dataType>Number</dataType>
+        <expression>IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Annual&quot;), MONTH( {!Loop_Existing_Recurring_Tasks.StartDate__c}),
+MOD( MONTH( {!Loop_Existing_Recurring_Tasks.StartDate__c} ) +
+IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Monthly&quot;), 1, 3 ), 12 )
+)</expression>
+        <scale>2</scale>
+    </formulas>
+    <interviewLabel>Recurring Work Item Creator {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Scheduled Recurring Work Item Creator</label>
+    <loops>
+        <name>Loop_Existing_Recurring_Tasks</name>
+        <label>Loop Existing Recurring Tasks</label>
+        <locationX>176</locationX>
+        <locationY>360</locationY>
+        <collectionReference>Get_Active_Recurring_Tasks</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Is_it_Time_for_New_Item</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Update_Old_Tasks</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_Tasks</name>
+        <label>Create Tasks</label>
+        <locationX>176</locationX>
+        <locationY>1176</locationY>
+        <inputReference>collNewTasks</inputReference>
+    </recordCreates>
+    <recordLookups>
+        <name>Get_Active_Recurring_Tasks</name>
+        <label>Get Active Recurring Tasks</label>
+        <locationX>176</locationX>
+        <locationY>252</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Loop_Existing_Recurring_Tasks</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Type__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Recurring Task</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Most_Recent_Recurring__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>WorkItem__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Old_Tasks</name>
+        <label>Update Old Tasks</label>
+        <locationX>176</locationX>
+        <locationY>1068</locationY>
+        <connector>
+            <targetReference>Create_Tasks</targetReference>
+        </connector>
+        <inputReference>collTasksToUpdate</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Active_Recurring_Tasks</targetReference>
+        </connector>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2024-01-01</startDate>
+            <startTime>00:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>collNewTasks</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>WorkItem__c</objectType>
+    </variables>
+    <variables>
+        <name>collTasksToUpdate</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>WorkItem__c</objectType>
+    </variables>
+    <variables>
+        <name>varNewTask</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>WorkItem__c</objectType>
+    </variables>
+</Flow>

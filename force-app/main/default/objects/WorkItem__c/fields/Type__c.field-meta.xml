@@ -32,6 +32,11 @@
                 <default>false</default>
                 <label>Bug</label>
             </value>
+            <value>
+                <fullName>Recurring Task</fullName>
+                <default>false</default>
+                <label>Recurring Task</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
