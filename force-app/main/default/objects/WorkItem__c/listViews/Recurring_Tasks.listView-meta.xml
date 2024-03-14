@@ -9,10 +9,5 @@
     <columns>Status__c</columns>
     <columns>StartDate__c</columns>
     <filterScope>Everything</filterScope>
-    <filters>
-        <field>RECORDTYPE</field>
-        <operation>equals</operation>
-        <value>012Ea000000Yg85</value>
-    </filters>
     <label>Recurring Tasks</label>
 </ListView>
