@@ -144,9 +144,7 @@
             <label>Time for New Item</label>
         </rules>
     </decisions>
-    <description>changed Recurring Task RT to Recurring Task Type
-added annual frequency
-removed Test Due Date</description>
+    <description>Flow to create next recurring task - Scheduled Runs Daily 12 am</description>
     <environments>Default</environments>
     <formulas>
         <name>forNextDueDate</name>
@@ -185,8 +183,8 @@ IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Monthly&quot
 )</expression>
         <scale>2</scale>
     </formulas>
-    <interviewLabel>Recurring Work Item Creator {!$Flow.CurrentDateTime}</interviewLabel>
-    <label>Scheduled Recurring Work Item Creator</label>
+    <interviewLabel>501C WI-Recurring Work Item Creator Scheduled {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>501C WI-Recurring Work Item Creator Scheduled</label>
     <loops>
         <name>Loop_Existing_Recurring_Tasks</name>
         <label>Loop Existing Recurring Tasks</label>

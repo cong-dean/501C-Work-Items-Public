@@ -25,6 +25,7 @@
             <stringValue>Task</stringValue>
         </value>
     </choices>
+    <description>Screen flow to create work item starting from an epic (used in action button)</description>
     <dynamicChoiceSets>
         <name>PriorityChoice</name>
         <dataType>Picklist</dataType>
@@ -42,8 +43,8 @@
         <picklistObject>WorkItem__c</picklistObject>
     </dynamicChoiceSets>
     <environments>Default</environments>
-    <interviewLabel>Button: Create New Work Item from Epic {!$Flow.CurrentDateTime}</interviewLabel>
-    <label>New Work Item from Epic (Button)</label>
+    <interviewLabel>501C WI-New Work Item from Epic (Button) {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>501C WI-New Work Item from Epic (Button)</label>
     <processMetadataValues>
         <name>BuilderType</name>
         <value>
