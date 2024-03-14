@@ -27,7 +27,7 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>richTextValue</name>
-                    <value>&lt;p&gt;&lt;strong style=&quot;font-size: 14px; font-family: tahoma;&quot;&gt;User manual on how to use 501C Work Items app to track progress on tasks:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://speed-drive-3934-dev-ed.scratch.my.salesforce.com/sfc/p/RL0000015YOg/a/RL000000DDqf/ki.iKG2mmuQrGrPubg41X42Y7ynQtJtQhCf5FDy3akk&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-size: 14px; font-family: tahoma;&quot;&gt;501C Work Items Manual&lt;/a&gt;&lt;span style=&quot;font-size: 14px; font-family: tahoma;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</value>
+                    <value>&lt;p&gt;&lt;strong style=&quot;font-family: tahoma; font-size: 14px;&quot;&gt;User manual on how to use 501C Work Items app to track progress on tasks:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://501commons.my.salesforce.com/sfc/p/#500000007K41/a/PH000000BXS5/aKkx_OXOA0l4wFWPVPY79UdTegyW31fAQQyI1GMh36w&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-family: tahoma; font-size: 14px;&quot;&gt;501C Work Items Manual&amp;nbsp;&lt;/a&gt;&lt;/p&gt;</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:richText</componentName>
                 <identifier>flexipage_richText</identifier>
