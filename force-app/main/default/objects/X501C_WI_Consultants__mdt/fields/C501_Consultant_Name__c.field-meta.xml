@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>C501_Consultant_Name__c</fullName>
+    <description>Name of the consultant. Needs to be same as picklist value on work item for 501 Consultant</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Name of the consultant. Needs to be same as picklist value on work item for 501 Consultant</inlineHelpText>
+    <label>Consultant Name</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

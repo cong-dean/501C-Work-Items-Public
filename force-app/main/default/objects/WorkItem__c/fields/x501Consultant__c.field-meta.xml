@@ -32,6 +32,11 @@
                 <default>false</default>
                 <label>Robin</label>
             </value>
+            <value>
+                <fullName>Mike</fullName>
+                <default>false</default>
+                <label>Mike</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

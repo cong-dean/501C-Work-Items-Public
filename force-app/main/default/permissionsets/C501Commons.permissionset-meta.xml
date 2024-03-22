@@ -87,6 +87,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>WorkItem__c.Day_of_Month_Start__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>WorkItem__c.Description__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -112,6 +117,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>WorkItem__c.Frequency__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>WorkItem__c.Issue_Key__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -128,6 +138,11 @@
     <fieldPermissions>
         <editable>true</editable>
         <field>WorkItem__c.Main_Task__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>WorkItem__c.Most_Recent_Recurring__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
