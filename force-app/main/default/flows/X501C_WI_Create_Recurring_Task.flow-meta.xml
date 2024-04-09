@@ -292,6 +292,12 @@ DATE( YEAR( TODAY() ), {!Start_Month}, {!Day_of_Month} ) &lt; TODAY(), YEAR( TOD
             </value>
         </inputAssignments>
         <inputAssignments>
+            <field>Most_Recent_Recurring__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
             <field>Priority__c</field>
             <value>
                 <elementReference>Priority</elementReference>
@@ -525,7 +531,7 @@ DATE( YEAR( TODAY() ), {!Start_Month}, {!Day_of_Month} ) &lt; TODAY(), YEAR( TOD
             <targetReference>Get_Recurring_Work_Items_Epic</targetReference>
         </connector>
     </start>
-    <status>Draft</status>
+    <status>Active</status>
     <textTemplates>
         <name>txtCreatedRecordLink</name>
         <isViewedAsPlainText>true</isViewedAsPlainText>
@@ -537,23 +543,5 @@ DATE( YEAR( TODAY() ), {!Start_Month}, {!Day_of_Month} ) &lt; TODAY(), YEAR( TOD
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>false</isOutput>
-    </variables>
-    <variables>
-        <name>varRecWI</name>
-        <dataType>SObject</dataType>
-        <isCollection>false</isCollection>
-        <isInput>false</isInput>
-        <isOutput>false</isOutput>
-        <objectType>WorkItem__c</objectType>
-    </variables>
-    <variables>
-        <name>varTrue</name>
-        <dataType>Boolean</dataType>
-        <isCollection>false</isCollection>
-        <isInput>false</isInput>
-        <isOutput>false</isOutput>
-        <value>
-            <booleanValue>true</booleanValue>
-        </value>
     </variables>
 </Flow>

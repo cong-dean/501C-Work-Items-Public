@@ -132,7 +132,7 @@
         <connector>
             <targetReference>Get_501_Assignee_Email</targetReference>
         </connector>
-        <filterFormula>CONTAINS( {!$Record.Assignee__r.Alias}, &quot;501&quot; ) &amp;&amp; 
+        <filterFormula>CONTAINS( {!$Record.Assignee__r.Alias}, &quot;501&quot; ) &amp;&amp; NOT( CONTAINS({!$User.Alias}, &quot;501&quot;)) &amp;&amp;
 ( NOT( CONTAINS( {!$Record__Prior.Assignee__r.Alias}, &quot;501&quot; ) ) || ISBLANK( {!$Record__Prior.Assignee__r.Alias} )  || ISNEW() )</filterFormula>
         <object>WorkItem__c</object>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
