@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RecurringItemMustBeActive</fullName>
+    <active>true</active>
+    <errorConditionFormula>Most_Recent_Recurring__c = false</errorConditionFormula>
+    <errorMessage>New Recurring Tasks must be marked Active Recurring Task. If you are attempting to create a new Recurring Task from the New button, try New Recurring Task instead.</errorMessage>
+</ValidationRule>
