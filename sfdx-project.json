@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Documentation",
-      "versionName": "Version 1.6 Colin",
-      "versionNumber": "1.6.0.NEXT"
+      "versionName": "Version 1.7 April",
+      "versionNumber": "1.7.0.NEXT"
     }
   ],
   "name": "Documentation",
@@ -25,6 +25,7 @@
     "Documentation@1.4.0-1": "04tPH0000000Ty5YAE",
     "Documentation@1.5.0-1": "04tPH0000007rNlYAI",
     "Documentation@1.5.0-2": "04tPH0000007rVpYAI",
-    "Documentation@1.6.0-1": "04tPH0000007rXRYAY"
+    "Documentation@1.6.0-1": "04tPH0000007rXRYAY",
+    "Documentation@1.7.0-1": "04tPH000000AYbVYAW"
   }
 }

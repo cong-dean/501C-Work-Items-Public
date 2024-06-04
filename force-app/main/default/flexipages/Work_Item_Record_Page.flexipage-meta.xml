@@ -146,6 +146,16 @@
                 <identifier>RecordC501_Frequency_cField</identifier>
             </fieldInstance>
         </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Day_of_Month_Start__c</fieldItem>
+                <identifier>RecordC501_Day_of_Month_Start_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
         <name>Facet-ddc98b9a-fded-4029-b062-926860ddcf57</name>
         <type>Facet</type>
     </flexiPageRegions>
@@ -231,8 +241,8 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.Main_Task__c</fieldItem>
-                <identifier>RecordC501_Main_Task_cField</identifier>
+                <fieldItem>Record.Sprint__c</fieldItem>
+                <identifier>RecordSprint__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -249,40 +259,10 @@
             <fieldInstance>
                 <fieldInstanceProperties>
                     <name>uiBehavior</name>
-                    <value>none</value>
-                </fieldInstanceProperties>
-                <fieldItem>Record.Story_Points__c</fieldItem>
-                <identifier>RecordC501_Story_Points_cField</identifier>
-            </fieldInstance>
-        </itemInstances>
-        <itemInstances>
-            <fieldInstance>
-                <fieldInstanceProperties>
-                    <name>uiBehavior</name>
-                    <value>none</value>
-                </fieldInstanceProperties>
-                <fieldItem>Record.T_Shirt_Size__c</fieldItem>
-                <identifier>RecordC501_T_Shirt_Size_cField</identifier>
-            </fieldInstance>
-        </itemInstances>
-        <itemInstances>
-            <fieldInstance>
-                <fieldInstanceProperties>
-                    <name>uiBehavior</name>
                     <value>required</value>
                 </fieldInstanceProperties>
                 <fieldItem>Record.Due_Date__c</fieldItem>
                 <identifier>RecordC501_Due_Date_cField</identifier>
-            </fieldInstance>
-        </itemInstances>
-        <itemInstances>
-            <fieldInstance>
-                <fieldInstanceProperties>
-                    <name>uiBehavior</name>
-                    <value>none</value>
-                </fieldInstanceProperties>
-                <fieldItem>Record.Completed_Date__c</fieldItem>
-                <identifier>RecordC501_Completed_Date_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -310,6 +290,16 @@
                         <rightValue>501</rightValue>
                     </criteria>
                 </visibilityRule>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Main_Task__c</fieldItem>
+                <identifier>RecordC501_Main_Task_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-53f57eca-b2eb-4f8d-bb19-63816c6b5487</name>
@@ -360,6 +350,16 @@
             <fieldInstance>
                 <fieldInstanceProperties>
                     <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.Completed_Date__c</fieldItem>
+                <identifier>RecordC501_Completed_Date_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
                     <value>required</value>
                 </fieldInstanceProperties>
                 <fieldItem>Record.Priority__c</fieldItem>
@@ -374,16 +374,6 @@
                 </fieldInstanceProperties>
                 <fieldItem>Record.Reporter__c</fieldItem>
                 <identifier>RecordReporter__cField</identifier>
-            </fieldInstance>
-        </itemInstances>
-        <itemInstances>
-            <fieldInstance>
-                <fieldInstanceProperties>
-                    <name>uiBehavior</name>
-                    <value>none</value>
-                </fieldInstanceProperties>
-                <fieldItem>Record.Sprint__c</fieldItem>
-                <identifier>RecordSprint__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
