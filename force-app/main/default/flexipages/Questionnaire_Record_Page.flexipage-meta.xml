@@ -71,8 +71,8 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.C501_Salesforce_Use_Duration__c</fieldItem>
-                <identifier>RecordC501_C501_Salesforce_Use_Duration_cField</identifier>
+                <fieldItem>Record.C510_First_Name__c</fieldItem>
+                <identifier>RecordC501__C510_First_Name__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -81,8 +81,8 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.C501_Use_Salesforce_to_Manage__c</fieldItem>
-                <identifier>RecordC501_C501_Use_Salesforce_to_Manage_cField</identifier>
+                <fieldItem>Record.C501_Last_Name__c</fieldItem>
+                <identifier>RecordC501__C501_Last_Name__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -91,8 +91,8 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.C501_Have_Everything_Needed_for_Job__c</fieldItem>
-                <identifier>RecordC501_C501_Have_Everything_Needed_for_Job_cField</identifier>
+                <fieldItem>Record.C501_Email__c</fieldItem>
+                <identifier>RecordC501__C501_Email__cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -157,8 +157,22 @@
         </itemInstances>
         <itemInstances>
             <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
                 <fieldItem>Record.C501_What_Else_Is_Needed__c</fieldItem>
                 <identifier>RecordC501__C501_What_Else_Is_Needed__cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.OwnerId</fieldItem>
+                <identifier>RecordOwnerIdField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-dc42797a-e6f4-4451-8162-8f573a377f32</name>
@@ -173,6 +187,36 @@
                 </fieldInstanceProperties>
                 <fieldItem>Record.C501_Organization_Role__c</fieldItem>
                 <identifier>RecordC501_C501_Organization_Role_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.C501_Salesforce_Use_Duration__c</fieldItem>
+                <identifier>RecordC501_C501_Salesforce_Use_Duration_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.C501_Use_Salesforce_to_Manage__c</fieldItem>
+                <identifier>RecordC501_C501_Use_Salesforce_to_Manage_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.C501_Have_Everything_Needed_for_Job__c</fieldItem>
+                <identifier>RecordC501_C501_Have_Everything_Needed_for_Job_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <itemInstances>
@@ -251,8 +295,18 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
-                <fieldItem>Record.OwnerId</fieldItem>
-                <identifier>RecordOwnerIdField</identifier>
+                <fieldItem>Record.Annual_Survey_Link__c</fieldItem>
+                <identifier>RecordC501_Annual_Survey_Link_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
+                <fieldItem>Record.C501_UserID__c</fieldItem>
+                <identifier>RecordC501_C501_UserID_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-a2e7e8f6-d5ef-42b7-b21d-4523b602e077</name>

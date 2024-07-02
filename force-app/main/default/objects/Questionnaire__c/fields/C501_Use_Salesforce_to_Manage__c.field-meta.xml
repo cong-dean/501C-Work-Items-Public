@@ -11,29 +11,64 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
+                <fullName>Reporting (tracking progress of fundraising campaigns, participation in programs, etc.)</fullName>
+                <default>false</default>
+                <label>Reporting (tracking progress of fundraising campaigns, participation in programs, etc.)</label>
+            </value>
+            <value>
+                <fullName>Email Communication (mass emails from lists or individual emails from contact or other records)</fullName>
+                <default>false</default>
+                <label>Email Communication (mass emails from lists or individual emails from contact or other records)</label>
+            </value>
+            <value>
+                <fullName>Mass Data Uploads</fullName>
+                <default>false</default>
+                <label>Mass Data Uploads</label>
+            </value>
+            <value>
+                <fullName>Data Entry (manual entry of individual gifts, contacts, etc.)</fullName>
+                <default>false</default>
+                <label>Data Entry (manual entry of individual gifts, contacts, etc.)</label>
+            </value>
+            <value>
+                <fullName>Data Hygiene (identifying and merging duplicate records, purging “junk” records, etc.)</fullName>
+                <default>false</default>
+                <label>Data Hygiene (identifying and merging duplicate records, purging “junk” records, etc.)</label>
+            </value>
+            <value>
+                <fullName>User Management (creating user accounts, resetting user passwords, etc.)</fullName>
+                <default>false</default>
+                <label>User Management (creating user accounts, resetting user passwords, etc.)</label>
+            </value>
+            <value>
                 <fullName>Donors</fullName>
                 <default>false</default>
+                <isActive>false</isActive>
                 <label>Donors</label>
-            </value>
-            <value>
-                <fullName>Programs</fullName>
-                <default>false</default>
-                <label>Programs</label>
-            </value>
-            <value>
-                <fullName>Volunteers</fullName>
-                <default>false</default>
-                <label>Volunteers</label>
             </value>
             <value>
                 <fullName>Grants</fullName>
                 <default>false</default>
+                <isActive>false</isActive>
                 <label>Grants</label>
             </value>
             <value>
                 <fullName>Other</fullName>
                 <default>false</default>
+                <isActive>false</isActive>
                 <label>Other</label>
+            </value>
+            <value>
+                <fullName>Programs</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Programs</label>
+            </value>
+            <value>
+                <fullName>Volunteers</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Volunteers</label>
             </value>
         </valueSetDefinition>
     </valueSet>

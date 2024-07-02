@@ -281,6 +281,16 @@
                     <name>uiBehavior</name>
                     <value>none</value>
                 </fieldInstanceProperties>
+                <fieldItem>Record.Main_Task__c</fieldItem>
+                <identifier>RecordC501_Main_Task_cField</identifier>
+            </fieldInstance>
+        </itemInstances>
+        <itemInstances>
+            <fieldInstance>
+                <fieldInstanceProperties>
+                    <name>uiBehavior</name>
+                    <value>none</value>
+                </fieldInstanceProperties>
                 <fieldItem>Record.x501Consultant__c</fieldItem>
                 <identifier>RecordC501_x501Consultant_cField</identifier>
                 <visibilityRule>
@@ -290,16 +300,6 @@
                         <rightValue>501</rightValue>
                     </criteria>
                 </visibilityRule>
-            </fieldInstance>
-        </itemInstances>
-        <itemInstances>
-            <fieldInstance>
-                <fieldInstanceProperties>
-                    <name>uiBehavior</name>
-                    <value>none</value>
-                </fieldInstanceProperties>
-                <fieldItem>Record.Main_Task__c</fieldItem>
-                <identifier>RecordC501_Main_Task_cField</identifier>
             </fieldInstance>
         </itemInstances>
         <name>Facet-53f57eca-b2eb-4f8d-bb19-63816c6b5487</name>

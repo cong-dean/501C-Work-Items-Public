@@ -95,7 +95,14 @@
                     <stringValue>@501</stringValue>
                 </rightValue>
             </conditions>
-           <connector>
+            <conditions>
+                <leftValueReference>$Record.Parent:C501__WorkItem__c.C501__x501Consultant__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
                 <targetReference>Get_Custom_Metadata_Type</targetReference>
             </connector>
             <label>YesConsulantand501</label>
@@ -171,6 +178,9 @@
         <filters>
             <field>C501_Consultant_Name__c</field>
             <operator>EqualTo</operator>
+            <value>
+                <stringValue>{!$Record.Parent:WorkItem__c.x501Consultant__c}}</stringValue>
+            </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>
         <object>X501C_WI_Consultants__mdt</object>

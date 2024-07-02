@@ -99,6 +99,13 @@
                 <elementReference>Loop_Existing_Recurring_Tasks.Assignee__c</elementReference>
             </value>
         </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.x501Consultant__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.x501Consultant__c</elementReference>
+            </value>
+        </assignmentItems>
         <connector>
             <targetReference>Set_Old_Item_Most_Recent_Status</targetReference>
         </connector>
@@ -271,12 +278,12 @@ IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Monthly&quot
         </connector>
         <schedule>
             <frequency>Daily</frequency>
-            <startDate>2024-01-01</startDate>
-            <startTime>00:00:00.000Z</startTime>
+            <startDate>2024-06-06</startDate>
+            <startTime>00:30:00.000Z</startTime>
         </schedule>
         <triggerType>Scheduled</triggerType>
     </start>
-    <status>Active</status>
+    <status>Draft</status>
     <variables>
         <name>collNewTasks</name>
         <dataType>SObject</dataType>
