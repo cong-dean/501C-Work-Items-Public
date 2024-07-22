@@ -179,7 +179,7 @@
             <field>C501_Consultant_Name__c</field>
             <operator>EqualTo</operator>
             <value>
-                <stringValue>{!$Record.Parent:WorkItem__c.x501Consultant__c}}</stringValue>
+                <stringValue></stringValue>
             </value>
         </filters>
         <getFirstRecordOnly>true</getFirstRecordOnly>
