@@ -98,10 +98,6 @@
                 <behavior>Edit</behavior>
                 <field>C501_UserID__c</field>
             </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>Annual_Survey_Link__c</field>
-            </layoutItems>
         </layoutColumns>
         <layoutColumns>
             <layoutItems>
