@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Documentation",
-      "versionName": "Version 1.7 April",
-      "versionNumber": "1.7.0.NEXT"
+      "versionName": "Version 1.8 July",
+      "versionNumber": "1.8.0.NEXT"
     }
   ],
   "name": "Documentation",
