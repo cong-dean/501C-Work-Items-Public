@@ -82,7 +82,7 @@
             <assignToReference>varNewTask.Type__c</assignToReference>
             <operator>Assign</operator>
             <value>
-                <stringValue>Task</stringValue>
+                <elementReference>Loop_Existing_Recurring_Tasks.Type__c</elementReference>
             </value>
         </assignmentItems>
         <assignmentItems>
@@ -104,6 +104,27 @@
             <operator>Assign</operator>
             <value>
                 <elementReference>Loop_Existing_Recurring_Tasks.x501Consultant__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Day_of_Month_Start__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Day_of_Month_Start__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Frequency__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.Frequency__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.AdditionalInformation__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Loop_Existing_Recurring_Tasks.AdditionalInformation__c</elementReference>
             </value>
         </assignmentItems>
         <connector>
@@ -283,7 +304,7 @@ IF( ISPICKVAL( {!Loop_Existing_Recurring_Tasks.Frequency__c}, &quot;Monthly&quot
         </schedule>
         <triggerType>Scheduled</triggerType>
     </start>
-    <status>Draft</status>
+    <status>Active</status>
     <variables>
         <name>collNewTasks</name>
         <dataType>SObject</dataType>

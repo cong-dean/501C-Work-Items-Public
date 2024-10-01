@@ -27,7 +27,7 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>richTextValue</name>
-                    <value>&lt;p&gt;&lt;strong style=&quot;font-family: tahoma; font-size: 14px;&quot;&gt;User manual on how to use 501C Work Items app to track progress on tasks:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://501commons.my.salesforce.com/sfc/p/#500000007K41/a/PH000000BXS5/aKkx_OXOA0l4wFWPVPY79UdTegyW31fAQQyI1GMh36w&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-family: tahoma; font-size: 14px;&quot;&gt;501C Work Items Manual&amp;nbsp;&lt;/a&gt;&lt;/p&gt;</value>
+                    <value>&lt;p&gt;&lt;strong style=&quot;font-size: 14px; font-family: tahoma;&quot;&gt;User manual on how to use 501C Work Items app to track progress on tasks:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://speed-speed-2366-dev-ed.scratch.my.salesforce.com/sfc/p/Ox000007G7sj/a/Ox000000HMSL/OmlDpMfviYxJwJoiKjdCVj2Qd1JUtIWLfFTfFDKL1v4&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-size: 14px; font-family: tahoma; color: rgb(7, 126, 237);&quot;&gt;&lt;u&gt;501C Work Items Manual&amp;nbsp;&lt;/u&gt;&lt;/a&gt;&lt;a href=&quot;https://speed-speed-2366-dev-ed.scratch.my.salesforce.com/sfc/p/Ox000007G7sj/a/Ox000000HMSL/OmlDpMfviYxJwJoiKjdCVj2Qd1JUtIWLfFTfFDKL1v4&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-size: 14px; color: rgb(7, 126, 237);&quot;&gt;&lt;u&gt;- 8.2024 R1&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:richText</componentName>
                 <identifier>flexipage_richText</identifier>
@@ -45,10 +45,17 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>flowName</name>
-                    <value>X501C_WI_Annual_Survey_Link</value>
+                    <value>X501C_Email_to_Users_Annual_Survey</value>
                 </componentInstanceProperties>
                 <componentName>flowruntime:interview</componentName>
-                <identifier>flowruntime_interview2</identifier>
+                <identifier>flowruntime_interview</identifier>
+                <visibilityRule>
+                    <criteria>
+                        <leftValue>{!$User.FirstName}</leftValue>
+                        <operator>CONTAINS</operator>
+                        <rightValue>501</rightValue>
+                    </criteria>
+                </visibilityRule>
             </componentInstance>
         </itemInstances>
         <name>Facet-38b219ec-7655-4caf-8c30-6d048211410f</name>
@@ -112,61 +119,11 @@
         <itemInstances>
             <componentInstance>
                 <componentInstanceProperties>
-                    <name>flowLayout</name>
-                    <value>oneColumn</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
-                    <name>flowName</name>
-                    <value>X501C_Email_to_Users_Annual_Survey</value>
-                </componentInstanceProperties>
-                <componentName>flowruntime:interview</componentName>
-                <identifier>flowruntime_interview</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>Facet-8e332581-4516-40e1-b9c2-8c7cebf482a1</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentInstanceProperties>
-                    <name>active</name>
-                    <value>true</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
-                    <name>body</name>
-                    <value>Facet-8e332581-4516-40e1-b9c2-8c7cebf482a1</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
-                    <name>title</name>
-                    <value>501C Only Annual Survey</value>
-                </componentInstanceProperties>
-                <componentName>flexipage:tab</componentName>
-                <identifier>flexipage_tab5</identifier>
-            </componentInstance>
-        </itemInstances>
-        <name>Facet-c96aafd8-62ca-47f0-adfc-73aa78667c6b</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentInstanceProperties>
                     <name>tabs</name>
                     <value>Facet-178d21ba-46e1-47e3-9032-e52cae83eea6</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:tabset</componentName>
                 <identifier>flexipage_tabset</identifier>
-            </componentInstance>
-        </itemInstances>
-        <itemInstances>
-            <componentInstance>
-                <componentInstanceProperties>
-                    <name>tabs</name>
-                    <value>Facet-c96aafd8-62ca-47f0-adfc-73aa78667c6b</value>
-                </componentInstanceProperties>
-                <componentName>flexipage:tabset</componentName>
-                <identifier>flexipage_tabset2</identifier>
             </componentInstance>
         </itemInstances>
         <name>main</name>
