@@ -3,7 +3,10 @@
     <fullName>All</fullName>
     <columns>NAME</columns>
     <columns>CREATED_DATE</columns>
+    <columns>C510_First_Name__c</columns>
+    <columns>C501_Last_Name__c</columns>
     <columns>LAST_UPDATE</columns>
+    <columns>C501_UserID__c</columns>
     <filterScope>Everything</filterScope>
     <label>All</label>
 </ListView>

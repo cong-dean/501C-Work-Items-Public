@@ -135,7 +135,7 @@
             <conditionLogic>and</conditionLogic>
             <conditions>
                 <leftValueReference>VarRColl_UsersSelected</leftValueReference>
-                <operator>IsNull</operator>
+                <operator>IsEmpty</operator>
                 <rightValue>
                     <booleanValue>false</booleanValue>
                 </rightValue>
@@ -150,7 +150,7 @@
             <conditionLogic>and</conditionLogic>
             <conditions>
                 <leftValueReference>VarRColl_UsersSelected</leftValueReference>
-                <operator>IsNull</operator>
+                <operator>IsEmpty</operator>
                 <rightValue>
                     <booleanValue>true</booleanValue>
                 </rightValue>
@@ -166,8 +166,8 @@
         <description>Creates Survey Link from Data collected from the User Record</description>
         <name>varF_SurveyLink</name>
         <dataType>String</dataType>
-        <expression>{!FormAssemblyForm}&amp;&quot;?tfa_2108=&quot;&amp;{!$User.Id}&amp;&quot;&amp;tfa_2105=&quot;&amp;SUBSTITUTE({!$User.FirstName}, &quot; &quot;, &quot;%20&quot;)&amp;&quot;&amp;tfa_2106=&quot;&amp;SUBSTITUTE({!$User.LastName}, &quot; &quot;, &quot;%20&quot;
-)</expression>
+        <expression>&quot;https://www.tfaforms.com/5129336?tfa_2108=&quot;&amp;{!Users_Selected.Id}&amp;
+&quot;&amp;tfa_2109=&quot;&amp;SUBSTITUTE({!Users_Selected.FirstName}, &quot; &quot;, &quot;%20&quot;)</expression>
     </formulas>
     <interviewLabel>501C-Email to Users-Annual Survey {!$Flow.CurrentDateTime}</interviewLabel>
     <label>501C-Email to Users-Annual Survey</label>
@@ -401,7 +401,7 @@
     <textTemplates>
         <name>varTTemplate_EmailBody</name>
         <isViewedAsPlainText>false</isViewedAsPlainText>
-        <text>&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;Hello {!Users_Selected.FirstName}!&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;501 Commons here, reaching out to you because we manage your Salesforce database.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;We are a fellow nonprofit organization who&apos;s mission is to amplify the strength of all nonprofits, so ALL people and communities flourish.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 14.6667px;&quot;&gt;To that end, we would appreciate 5 minutes of your time to take this short survey related to how you use Salesforce.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 14.6667px;&quot;&gt;Click This Link To Take The Survey:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;background-color: transparent; color: rgb(56, 126, 247); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;&lt;u&gt;{!varF_SurveyLink}﻿&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;Salesforce offers many ways to help your organization do more good with less resources and we need your help to uncover how to leverage it most effectively.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;Thank you very much for your time!&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;Sincerely,&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: rgb(0, 0, 0); font-family: Arial, sans-serif; font-size: 11pt;&quot;&gt;The 501 Commons Data Solutions Team&lt;/span&gt;&lt;/p&gt;</text>
+        <text>&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;Hello {!Users_Selected.FirstName}!&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;501 Commons here, reaching out to you because we manage your Salesforce database.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;We are a fellow nonprofit organization whose mission is to amplify the strength of all nonprofits, so ALL people and communities flourish.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14.6667px; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;To that end, we would appreciate 5 minutes of your time to take this short survey related to how you use Salesforce.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14.6667px; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: rgb(255, 255, 255);&quot;&gt;Click This Link To Take The Survey:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(56, 126, 247); background-color: transparent;&quot;&gt;&lt;u&gt;{!varF_SurveyLink}﻿&lt;/u&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;Salesforce offers many ways to help your organization do more good with less resources and we need your help to uncover how to leverage it most effectively.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;Thank you very much for your time!&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;Sincerely,&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent;&quot;&gt;The 501 Commons Data Solutions Team&lt;/span&gt;&lt;/p&gt;</text>
     </textTemplates>
     <variables>
         <name>VarRColl_UsersSelected</name>

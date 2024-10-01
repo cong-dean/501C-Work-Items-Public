@@ -635,7 +635,8 @@
     </dashboardGridLayout>
     <dashboardType>SpecifiedUser</dashboardType>
     <isGridLayout>true</isGridLayout>
-    <runningUser>test-xe44whwqq5dz@example.com</runningUser>
+    <owner>test-etkbtr5ijhom@example.com</owner>
+    <runningUser>test-etkbtr5ijhom@example.com</runningUser>
     <textColor>#000000</textColor>
     <title>501 Commons Work Items</title>
     <titleColor>#000000</titleColor>

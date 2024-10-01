@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomHelpMenuSection xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customHelpMenuItems>
+        <linkUrl>https://speed-speed-2366-dev-ed.scratch.my.salesforce.com/sfc/p/Ox000007G7sj/a/Ox000000HMSL/OmlDpMfviYxJwJoiKjdCVj2Qd1JUtIWLfFTfFDKL1v4</linkUrl>
+        <masterLabel>501C Work Items App Manual - 8.2024 R1</masterLabel>
+        <sortOrder>1</sortOrder>
+    </customHelpMenuItems>
+    <masterLabel>501C Help Menu</masterLabel>
+</CustomHelpMenuSection>
