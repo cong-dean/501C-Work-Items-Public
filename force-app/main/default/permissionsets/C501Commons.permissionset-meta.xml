@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
-    <applicationVisibilities>
-        <application>C501Commons</application>
-        <visible>true</visible>
-    </applicationVisibilities>
     <description>Create Work Items and Sprints</description>
     <fieldPermissions>
         <editable>true</editable>
