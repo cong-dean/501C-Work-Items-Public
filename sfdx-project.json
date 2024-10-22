@@ -4,8 +4,8 @@
       "path": "force-app",
       "default": true,
       "package": "Documentation",
-      "versionName": "Version 1.8 July",
-      "versionNumber": "1.8.0.NEXT"
+      "versionName": "Version 1.8 October",
+      "versionNumber": "1.8.0.9"
     }
   ],
   "name": "Documentation",
@@ -29,6 +29,8 @@
     "Documentation@1.7.0-1": "04tPH000000AYbVYAW",
     "Documentation@1.8.0-1": "04tPH000000H0d7YAC",
     "Documentation@1.8.0-2": "04tPH000000PpH3YAK",
-    "Documentation@1.8.0-3": "04tPH000000PrxBYAS"
+    "Documentation@1.8.0-3": "04tPH000000PrxBYAS",
+    "Documentation@1.8.0-4": "04tPH000000Pv4jYAC",
+    "Documentation@1.8.0-5": "04tPH000000Pv7xYAC"
   }
 }
