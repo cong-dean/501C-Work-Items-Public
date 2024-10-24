@@ -9,5 +9,5 @@
     <openType>replace</openType>
     <protected>false</protected>
     <requireRowSelection>true</requireRowSelection>
-    <url>/flow/C501/Move_Work_Items?retURL=/a00/o</url>
+    <url>/flow/C501/X501_WI_Add_Work_Items_to_Sprint?retURL=/a00/o</url>
 </WebLink>
