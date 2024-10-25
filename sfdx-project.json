@@ -5,7 +5,7 @@
       "default": true,
       "package": "Documentation",
       "versionName": "Version 1.8 October",
-      "versionNumber": "1.8.0.9"
+      "versionNumber": "1.9.0.NEXT"
     }
   ],
   "name": "Documentation",
@@ -32,6 +32,7 @@
     "Documentation@1.8.0-3": "04tPH000000PrxBYAS",
     "Documentation@1.8.0-4": "04tPH000000Pv4jYAC",
     "Documentation@1.8.0-5": "04tPH000000Pv7xYAC",
-    "Documentation@1.8.0-9": "04tPH000000Pxw9YAC"
+    "Documentation@1.8.0-9": "04tPH000000Pxw9YAC",
+    "Documentation@1.9.0-1": "04tPH000000Q4eHYAS"
   }
 }
