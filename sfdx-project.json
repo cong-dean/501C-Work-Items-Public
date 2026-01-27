@@ -1,12 +1,12 @@
 {
   "packageDirectories": [
     {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
       "path": "force-app",
       "default": true,
-      "namespace": "",
       "package": "501C Work Items",
-      "versionName": "v1.0",
-      "versionNumber": "1.0.0.NEXT"
+      "versionDescription": ""
     }
   ],
   "name": "501C Work Items",
@@ -34,6 +34,7 @@
     "Documentation@1.8.0-4": "04tPH000000Pv4jYAC",
     "Documentation@1.8.0-5": "04tPH000000Pv7xYAC",
     "Documentation@1.8.0-9": "04tPH000000Pxw9YAC",
-    "Documentation@1.9.0-1": "04tPH000000Q4eHYAS"
+    "Documentation@1.9.0-1": "04tPH000000Q4eHYAS",
+    "501C Work Items": "0Hoak0000001DUfCAM"
   }
 }
