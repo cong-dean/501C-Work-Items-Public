@@ -3,13 +3,14 @@
     {
       "path": "force-app",
       "default": true,
-      "package": "Documentation",
-      "versionName": "Version 2.0 January",
-      "versionNumber": "2.0.0.NEXT"
+      "namespace": "",
+      "package": "501C Work Items",
+      "versionName": "v1.0",
+      "versionNumber": "1.0.0.NEXT"
     }
   ],
-  "name": "Documentation",
-  "namespace": "C501",
+  "name": "501C Work Items",
+  "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "59.0",
   "packageAliases": {
