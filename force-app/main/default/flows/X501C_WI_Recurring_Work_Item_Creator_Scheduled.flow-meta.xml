@@ -100,13 +100,6 @@
             </value>
         </assignmentItems>
         <assignmentItems>
-            <assignToReference>varNewTask.x501Consultant__c</assignToReference>
-            <operator>Assign</operator>
-            <value>
-                <elementReference>Loop_Existing_Recurring_Tasks.x501Consultant__c</elementReference>
-            </value>
-        </assignmentItems>
-        <assignmentItems>
             <assignToReference>varNewTask.Day_of_Month_Start__c</assignToReference>
             <operator>Assign</operator>
             <value>
@@ -125,6 +118,13 @@
             <operator>Assign</operator>
             <value>
                 <elementReference>Loop_Existing_Recurring_Tasks.AdditionalInformation__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>varNewTask.Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>New</stringValue>
             </value>
         </assignmentItems>
         <connector>

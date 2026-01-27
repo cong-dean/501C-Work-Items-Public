@@ -18,11 +18,6 @@
                 <label>New</label>
             </value>
             <value>
-                <fullName>Investigation</fullName>
-                <default>false</default>
-                <label>Investigation</label>
-            </value>
-            <value>
                 <fullName>Approved To do</fullName>
                 <default>false</default>
                 <label>Approved To do</label>

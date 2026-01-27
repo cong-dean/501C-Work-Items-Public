@@ -11,7 +11,6 @@
         <picklistValueName>Approved To do</picklistValueName>
     </pathAssistantSteps>
     <pathAssistantSteps>
-        <fieldNames>EndDate__c</fieldNames>
         <fieldNames>Closed_Reason__c</fieldNames>
         <fieldNames>Status__c</fieldNames>
         <picklistValueName>Closed</picklistValueName>
@@ -22,12 +21,6 @@
         <picklistValueName>In Progress</picklistValueName>
     </pathAssistantSteps>
     <pathAssistantSteps>
-        <fieldNames>Due_Date__c</fieldNames>
-        <fieldNames>Subject__c</fieldNames>
-        <fieldNames>Type__c</fieldNames>
-        <picklistValueName>Investigation</picklistValueName>
-    </pathAssistantSteps>
-    <pathAssistantSteps>
         <fieldNames>Assignee__c</fieldNames>
         <fieldNames>Due_Date__c</fieldNames>
         <fieldNames>Epic__c</fieldNames>
@@ -36,7 +29,6 @@
         <picklistValueName>New</picklistValueName>
     </pathAssistantSteps>
     <pathAssistantSteps>
-        <fieldNames>EndDate__c</fieldNames>
         <fieldNames>Assignee__c</fieldNames>
         <fieldNames>Description__c</fieldNames>
         <fieldNames>AdditionalInformation__c</fieldNames>

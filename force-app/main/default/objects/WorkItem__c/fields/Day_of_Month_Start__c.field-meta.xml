@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Day_of_Month_Start__c</fullName>
-    <description>for recurring Work Items</description>
+    <description>for recurring tasks</description>
     <externalId>false</externalId>
-    <inlineHelpText>for recurring Work Items</inlineHelpText>
+    <inlineHelpText>day of the month on which recurring task will be created</inlineHelpText>
     <label>Day of Month Start</label>
     <precision>18</precision>
     <required>false</required>

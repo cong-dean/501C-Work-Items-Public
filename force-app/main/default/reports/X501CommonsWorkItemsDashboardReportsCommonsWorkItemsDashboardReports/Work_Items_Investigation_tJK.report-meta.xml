@@ -19,9 +19,6 @@
         <field>WorkItem__c.StartDate__c</field>
     </columns>
     <columns>
-        <field>WorkItem__c.EndDate__c</field>
-    </columns>
-    <columns>
         <field>WorkItem__c.Description__c</field>
     </columns>
     <columns>
@@ -32,9 +29,6 @@
     </columns>
     <columns>
         <field>WorkItem__c.Sprint__c</field>
-    </columns>
-    <columns>
-        <field>WorkItem__c.RelatedWorkItem__c</field>
     </columns>
     <columns>
         <field>WorkItem__c.Reporter__c</field>
@@ -49,7 +43,7 @@
             <columnToColumn>false</columnToColumn>
             <isUnlocked>true</isUnlocked>
             <operator>equals</operator>
-            <value>Investigation</value>
+            <value></value>
         </criteriaItems>
         <criteriaItems>
             <column>WorkItem__c.Blocked__c</column>

@@ -4,7 +4,6 @@
     <columns>NAME</columns>
     <columns>Assignee__c</columns>
     <columns>Subject__c</columns>
-    <columns>EndDate__c</columns>
     <columns>Description__c</columns>
     <columns>Priority__c</columns>
     <columns>Sprint__c</columns>

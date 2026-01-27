@@ -3,8 +3,8 @@
     <fullName>Most_Recent_Recurring__c</fullName>
     <defaultValue>false</defaultValue>
     <description>Uncheck this box to prevent future recurring tasks from being created.</description>
-    <inlineHelpText>Check this box when creating a Recurring Task
-Uncheck this box to prevent future Recurring Tasks from being created.</inlineHelpText>
+    <externalId>false</externalId>
+    <inlineHelpText>Uncheck this box to prevent future Recurring Tasks from being created.</inlineHelpText>
     <label>Active Recurring Task</label>
     <trackFeedHistory>false</trackFeedHistory>
     <trackHistory>false</trackHistory>

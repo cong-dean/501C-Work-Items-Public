@@ -27,38 +27,13 @@
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>richTextValue</name>
-                    <value>&lt;p&gt;&lt;strong style=&quot;font-size: 14px; font-family: tahoma;&quot;&gt;User manual on how to use 501C Work Items app to track progress on tasks:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://speed-speed-2366-dev-ed.scratch.my.salesforce.com/sfc/p/Ox000007G7sj/a/Ox000000HMSL/OmlDpMfviYxJwJoiKjdCVj2Qd1JUtIWLfFTfFDKL1v4&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-size: 14px; font-family: tahoma; color: rgb(7, 126, 237);&quot;&gt;&lt;u&gt;501C Work Items Manual&amp;nbsp;&lt;/u&gt;&lt;/a&gt;&lt;a href=&quot;https://speed-speed-2366-dev-ed.scratch.my.salesforce.com/sfc/p/Ox000007G7sj/a/Ox000000HMSL/OmlDpMfviYxJwJoiKjdCVj2Qd1JUtIWLfFTfFDKL1v4&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;font-size: 14px; color: rgb(7, 126, 237);&quot;&gt;&lt;u&gt;- 8.2024 R1&lt;/u&gt;&lt;/a&gt;&lt;/p&gt;</value>
+                    <value>&lt;p&gt;Download the &lt;a href=&quot;https://501commons.my.salesforce.com/sfc/p/500000007K41/a/PH000002MWWL/74B6DvaWrCOqRWdRY9wQKA1eb3PdYZffNkp1cjrhlDg&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot;&gt;501C Work Items Manual&lt;/a&gt;.&lt;/p&gt;</value>
                 </componentInstanceProperties>
                 <componentName>flexipage:richText</componentName>
                 <identifier>flexipage_richText</identifier>
             </componentInstance>
         </itemInstances>
-        <name>Facet-b21269f0-b5b3-4498-8b9f-ff4351884c49</name>
-        <type>Facet</type>
-    </flexiPageRegions>
-    <flexiPageRegions>
-        <itemInstances>
-            <componentInstance>
-                <componentInstanceProperties>
-                    <name>flowLayout</name>
-                    <value>oneColumn</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
-                    <name>flowName</name>
-                    <value>X501C_Email_to_Users_Annual_Survey</value>
-                </componentInstanceProperties>
-                <componentName>flowruntime:interview</componentName>
-                <identifier>flowruntime_interview</identifier>
-                <visibilityRule>
-                    <criteria>
-                        <leftValue>{!$User.FirstName}</leftValue>
-                        <operator>CONTAINS</operator>
-                        <rightValue>501</rightValue>
-                    </criteria>
-                </visibilityRule>
-            </componentInstance>
-        </itemInstances>
-        <name>Facet-38b219ec-7655-4caf-8c30-6d048211410f</name>
+        <name>Facet-cf93b052-a864-404e-a168-7566fcf93e7f</name>
         <type>Facet</type>
     </flexiPageRegions>
     <flexiPageRegions>
@@ -83,12 +58,8 @@
         <itemInstances>
             <componentInstance>
                 <componentInstanceProperties>
-                    <name>active</name>
-                    <value>false</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
                     <name>body</name>
-                    <value>Facet-b21269f0-b5b3-4498-8b9f-ff4351884c49</value>
+                    <value>Facet-cf93b052-a864-404e-a168-7566fcf93e7f</value>
                 </componentInstanceProperties>
                 <componentInstanceProperties>
                     <name>title</name>
@@ -96,20 +67,6 @@
                 </componentInstanceProperties>
                 <componentName>flexipage:tab</componentName>
                 <identifier>flexipage_tab</identifier>
-            </componentInstance>
-        </itemInstances>
-        <itemInstances>
-            <componentInstance>
-                <componentInstanceProperties>
-                    <name>body</name>
-                    <value>Facet-38b219ec-7655-4caf-8c30-6d048211410f</value>
-                </componentInstanceProperties>
-                <componentInstanceProperties>
-                    <name>title</name>
-                    <value>Annual Survey</value>
-                </componentInstanceProperties>
-                <componentName>flexipage:tab</componentName>
-                <identifier>flexipage_tab3</identifier>
             </componentInstance>
         </itemInstances>
         <name>Facet-178d21ba-46e1-47e3-9032-e52cae83eea6</name>

@@ -17,19 +17,9 @@
                 <label>Task</label>
             </value>
             <value>
-                <fullName>Subtask</fullName>
-                <default>false</default>
-                <label>Subtask</label>
-            </value>
-            <value>
                 <fullName>Epic</fullName>
                 <default>false</default>
                 <label>Epic</label>
-            </value>
-            <value>
-                <fullName>Bug</fullName>
-                <default>false</default>
-                <label>Bug</label>
             </value>
             <value>
                 <fullName>Recurring Task</fullName>

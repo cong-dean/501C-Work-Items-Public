@@ -3,7 +3,6 @@
     <fullName>Sprint</fullName>
     <columns>NAME</columns>
     <columns>Subject__c</columns>
-    <columns>EndDate__c</columns>
     <columns>Sprint__c</columns>
     <columns>Assignee__c</columns>
     <columns>Status__c</columns>

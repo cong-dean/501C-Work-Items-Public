@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Layout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <excludeButtons>OpenSlackRecordChannel</excludeButtons>
     <excludeButtons>Submit</excludeButtons>
     <layoutSections>
         <customLabel>false</customLabel>
@@ -53,14 +54,6 @@
             </layoutItems>
             <layoutItems>
                 <behavior>Edit</behavior>
-                <field>RelatedWorkItem__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Readonly</behavior>
-                <field>Related_Work_Item_Subject__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
                 <field>Sprint__c</field>
             </layoutItems>
             <layoutItems>
@@ -94,22 +87,6 @@
             <layoutItems>
                 <behavior>Readonly</behavior>
                 <field>Epic_Subject__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>x501Consultant__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Issue_Key__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Issue_id__c</field>
-            </layoutItems>
-            <layoutItems>
-                <behavior>Edit</behavior>
-                <field>Jira_attachment_reference__c</field>
             </layoutItems>
         </layoutColumns>
         <layoutColumns>
@@ -255,20 +232,9 @@
         <relatedList>RelatedContentNoteList</relatedList>
     </relatedLists>
     <relatedLists>
-        <excludeButtons>MassChangeOwner</excludeButtons>
-        <excludeButtons>New</excludeButtons>
-        <fields>NAME</fields>
-        <fields>StartDate__c</fields>
-        <fields>EndDate__c</fields>
-        <fields>Status__c</fields>
-        <fields>Assignee__c</fields>
-        <relatedList>WorkItem__c.RelatedWorkItem__c</relatedList>
-    </relatedLists>
-    <relatedLists>
         <fields>NAME</fields>
         <fields>Subject__c</fields>
         <fields>Assignee__c</fields>
-        <fields>EndDate__c</fields>
         <relatedList>WorkItem__c.Epic__c</relatedList>
         <sortField>NAME</sortField>
         <sortOrder>Asc</sortOrder>
@@ -277,7 +243,6 @@
         <fields>NAME</fields>
         <fields>Subject__c</fields>
         <fields>Assignee__c</fields>
-        <fields>EndDate__c</fields>
         <relatedList>WorkItem__c.Main_Task__c</relatedList>
     </relatedLists>
     <relatedLists>
@@ -290,7 +255,7 @@
     <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
     <showSubmitAndAttachButton>false</showSubmitAndAttachButton>
     <summaryLayout>
-        <masterLabel>00hEa0000020RTo</masterLabel>
+        <masterLabel>00hRL00000Ed8PD</masterLabel>
         <sizeX>4</sizeX>
         <sizeY>0</sizeY>
         <summaryLayoutStyle>Default</summaryLayoutStyle>

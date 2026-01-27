@@ -19,9 +19,6 @@
         <field>WorkItem__c.StartDate__c</field>
     </columns>
     <columns>
-        <field>WorkItem__c.EndDate__c</field>
-    </columns>
-    <columns>
         <field>WorkItem__c.Completed_Date__c</field>
     </columns>
     <columns>
@@ -38,9 +35,6 @@
     </columns>
     <columns>
         <field>WorkItem__c.Sprint__c</field>
-    </columns>
-    <columns>
-        <field>WorkItem__c.RelatedWorkItem__c</field>
     </columns>
     <columns>
         <field>WorkItem__c.Reporter__c</field>

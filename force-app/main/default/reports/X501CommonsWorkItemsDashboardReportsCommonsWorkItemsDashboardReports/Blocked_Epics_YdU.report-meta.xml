@@ -16,9 +16,6 @@
         <field>WorkItem__c.StartDate__c</field>
     </columns>
     <columns>
-        <field>WorkItem__c.EndDate__c</field>
-    </columns>
-    <columns>
         <field>WorkItem__c.Blocked_Reason__c</field>
     </columns>
     <columns>
@@ -29,9 +26,6 @@
     </columns>
     <columns>
         <field>WorkItem__c.Sprint__c</field>
-    </columns>
-    <columns>
-        <field>WorkItem__c.RelatedWorkItem__c</field>
     </columns>
     <columns>
         <field>WorkItem__c.Assignee__c</field>

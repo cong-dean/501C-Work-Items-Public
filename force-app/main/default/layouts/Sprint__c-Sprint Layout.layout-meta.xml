@@ -73,7 +73,6 @@
         <excludeButtons>MassChangeOwner</excludeButtons>
         <excludeButtons>New</excludeButtons>
         <fields>NAME</fields>
-        <fields>EndDate__c</fields>
         <fields>Priority__c</fields>
         <fields>Status__c</fields>
         <fields>Assignee__c</fields>
