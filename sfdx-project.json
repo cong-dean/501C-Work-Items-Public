@@ -1,12 +1,11 @@
 {
   "packageDirectories": [
     {
-      "versionName": "ver 0.1",
-      "versionNumber": "0.1.0.NEXT",
       "path": "force-app",
-      "default": false,
+      "default": true,
       "package": "Documentation",
-      "versionDescription": ""
+      "versionName": "Version 2.0 January",
+      "versionNumber": "2.0.0.NEXT"
     }
   ],
   "name": "Documentation",
@@ -14,7 +13,7 @@
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "59.0",
   "packageAliases": {
-    "Documentation": "0Hoak0000001DT3CAM",
+    "Documentation": "0Ho6Q000000GmaYSAS",
     "Documentation@1.0.0-1": "04t6Q000000UAVRQA4",
     "Documentation@1.0.0-2": "04t6Q000000UAVWQA4",
     "Documentation@1.0.0-3": "04t6Q000000UAWUQA4",
