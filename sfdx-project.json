@@ -1,41 +1,11 @@
 {
   "packageDirectories": [
     {
-      "versionName": "ver 0.1",
-      "versionNumber": "0.1.0.NEXT",
       "path": "force-app",
-      "default": true,
-      "package": "501C Work Items",
-      "versionDescription": ""
+      "default": true
     }
   ],
-  "name": "501C Work Items",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
-  "sourceApiVersion": "59.0",
-  "packageAliases": {
-    "Documentation": "0Ho6Q000000GmaYSAS",
-    "Documentation@1.0.0-1": "04t6Q000000UAVRQA4",
-    "Documentation@1.0.0-2": "04t6Q000000UAVWQA4",
-    "Documentation@1.0.0-3": "04t6Q000000UAWUQA4",
-    "Documentation@1.0.0-4": "04t6Q000000UAWZQA4",
-    "Documentation@1.0.1-1": "04t6Q000000UAWeQAO",
-    "Documentation@1.0.2-1": "04t6Q000000UAqyQAG",
-    "Documentation@1.3.0-1": "04tPH000000054XYAQ",
-    "Documentation@1.3.0-2": "04tPH0000000569YAA",
-    "Documentation@1.4.0-1": "04tPH0000000Ty5YAE",
-    "Documentation@1.5.0-1": "04tPH0000007rNlYAI",
-    "Documentation@1.5.0-2": "04tPH0000007rVpYAI",
-    "Documentation@1.6.0-1": "04tPH0000007rXRYAY",
-    "Documentation@1.7.0-1": "04tPH000000AYbVYAW",
-    "Documentation@1.8.0-1": "04tPH000000H0d7YAC",
-    "Documentation@1.8.0-2": "04tPH000000PpH3YAK",
-    "Documentation@1.8.0-3": "04tPH000000PrxBYAS",
-    "Documentation@1.8.0-4": "04tPH000000Pv4jYAC",
-    "Documentation@1.8.0-5": "04tPH000000Pv7xYAC",
-    "Documentation@1.8.0-9": "04tPH000000Pxw9YAC",
-    "Documentation@1.9.0-1": "04tPH000000Q4eHYAS",
-    "501C Work Items": "0Hoak0000001DUfCAM",
-    "501C Work Items@0.1.0-1": "04tak000000Lt7xAAC"
-  }
+  "sourceApiVersion": "59.0"
 }
