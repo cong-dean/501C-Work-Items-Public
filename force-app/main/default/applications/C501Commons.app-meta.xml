@@ -21,5 +21,4 @@
     <tabs>standard-report</tabs>
     <tabs>Meeting_Notes__c</tabs>
     <uiType>Lightning</uiType>
-    <utilityBar>Release_Management_UtilityBar</utilityBar>
 </CustomApplication>
